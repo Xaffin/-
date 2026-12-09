@@ -4164,6 +4164,20 @@ https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/HBO.m3u8
 https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Hbohits.m3u8
 
 =============
+#EXTINF:0 tvg-logo="https://i.imgur.com/dhbuIcw.jpeg" group-title="HBO;FILM",👩‍🚀 HBO ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HboID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/kkMv5vL.jpeg" group-title="HBO;FILM",👩‍🚀 HBO Family ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbofamilyID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/SL2eG04.jpeg" group-title="HBO;FILM",👩‍🚀 HBO Hits ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbohitsID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/X4vptVQ.jpeg" group-title="HBO;FILM",👩‍🚀 HBO Signature ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbosignatureID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/nMGp9FR.jpeg" group-title="HBO;FILM",👩‍🚀 Cinemax ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbocinemaxID.m3u8
 
 HBO
 #EXTINF:-1 tvg-id="" tvg-name="IDS: HBO" tvg-logo="https://i.imgur.com/P02lpW5.jpeg" group-title="HBO;FILM",🥤 HBO (🦇🦇)
