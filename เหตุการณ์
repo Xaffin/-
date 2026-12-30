@@ -12,6 +12,52 @@ https://iheart-iheart80s-1-us.roku.wurl.tv/playlist.m3u8
 =====================
 PRIORITAS TAB
 =====================
+#EXTINF:-1 group-logo="https://i.imgur.com/RvobcWg.jpeg",⭐➡️VOD PRIORITAS⬅️⭐
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/BLuWGsHNl54/maxresdefault.jpg" group-title="⭐➡️VOD PRIORITAS⬅️⭐", GOD SKIN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/GodSkin.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/UKaWzMf9Ybc/maxresdefault.jpg" group-title="⭐➡️VOD PRIORITAS⬅️⭐", GHOST SOLDIER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/GhostSoldier.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://pic1.iqiyipic.com/jisu/20261219/64/c4/78b88f52214c24a6005ab2a46c80edfd_1013_569.jpg" group-title="⭐➡️VOD PRIORITAS⬅️⭐", IMMORTAL DYNASTY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/ImmortalDynasty.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/DmphKRCN4LQ/maxresdefault.jpg" group-title="⭐➡️VOD PRIORITAS⬅️⭐", OPERATION MOLE (OM)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/OperationMole.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/BYV-xafa4hY/maxresdefault.jpg" group-title="⭐➡️VOD PRIORITAS⬅️⭐", KUNG FU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/KungFu.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS01wLagQ1DMYUXkJpyKujiTblywlQ-st3VJGlFoA5FzEyp6tH6TNFaBCib&s=10" group-title="⭐➡️VOD PRIORITAS⬅️⭐", CONFESSIONS OF A SHAMAN 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/ConfessionsOfA-Shaman.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/9HmriOGtby4/maxresdefault.jpg" group-title="⭐➡️VOD PRIORITAS⬅️⭐", RAMAYANA - RISE OF A LAGEND
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/RamayanaRiseOfA-Legend.m3u8
+
+
+=====================
+PRIORITAS TAB
+=====================
 #EXTINF:-1 group-logo="https://i.imgur.com/RvobcWg.jpeg",⭐➡️VOD LOKAL PRIORITAS⬅️⭐
 
 
