@@ -3851,7 +3851,13 @@ https://filexott.uk:8443/live/ahsan627/62627288292/302289.ts
 http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/1179170
 
 
-
+===========
+#EXTINF:-1 tvg-id="60" group-title="KIDS" tvg-name="Nick Jr" tvg-logo="https://i.ibb.co.com/ynfqwNzR/NJ.png",╰┈➤Nick Jr (ENG) (DUAL AUDIO)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=60&type=license
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+https://dsgtq5sngxkde.cloudfront.net/nickjr/index.m3u8
 
 ================
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" group-title="ANAK" tvg-logo="https://i.imgur.com/5GYwymQ.jpeg",╰┈➤Nickelodeon HD Thailand (🍬SUBJECT TES)(DUAL AUDIO)
@@ -8680,7 +8686,7 @@ https://dsgtq5sngxkde.cloudfront.net/rtv/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
 
-#EXTINF:-1 tvg-id="Dreamworks" tvg-name="Dreamworks" tvg-logo="https://i.imgur.com/rzdTiDx.jpeg" group-title="ANAK",╰┈➤Dreamworks (⚡MG24)(ENG)
+#EXTINF:-1 tvg-id="Dreamworks" tvg-name="Dreamworks" tvg-logo="https://i.imgur.com/rzdTiDx.jpeg" group-title="ANAK",╰┈➤Dreamworks (⚡MG24)(ENG)(INDO)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/dreamworks/index.m3u8
